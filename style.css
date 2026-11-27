@@ -1,0 +1,139 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #243b55;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    margin-bottom: 15px;
+}
+
+/* Navigation */
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus {
+    color: #ffd166;
+    text-decoration: underline;
+}
+
+/* Main Content */
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 25px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+}
+
+h2 {
+    color: #243b55;
+    margin-bottom: 15px;
+}
+
+article {
+    padding: 15px;
+    margin-top: 15px;
+    border-left: 4px solid #243b55;
+    background-color: #f4f7fb;
+}
+
+/* Contact Form */
+
+form div {
+    margin-bottom: 12px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #777;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    background-color: #243b55;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover,
+button:focus {
+    background-color: #375a7f;
+    outline: 3px solid #ffd166;
+}
+
+/* Keyboard Focus */
+
+a:focus,
+input:focus,
+textarea:focus {
+    outline: 3px solid #e09f3e;
+    outline-offset: 3px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #243b55;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+    nav ul {
+        gap: 15px;
+    }
+
+    main {
+        padding: 15px;
+    }
+}
